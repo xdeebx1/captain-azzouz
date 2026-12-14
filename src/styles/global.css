@@ -838,6 +838,22 @@ button {
     height 0.5s var(--ease),
     filter 0.3s;
 }
+/* Wordmark: the site has no usable logo art of its own, so the nav shows the
+   name in the site's serif face instead of another cartoon's logo. */
+.nl__word {
+  font-family: var(--serif);
+  font-weight: 900;
+  font-size: 34px;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--sun);
+  text-shadow: 0 2px 0 var(--sun-deep);
+  filter: drop-shadow(0 6px 14px rgb(10 40 60 / 0.25));
+  transition: filter 0.3s;
+}
+.nb[data-past="true"] .nl__word {
+  filter: none;
+}
 .nb {
   position: fixed;
   top: 0;
@@ -1227,6 +1243,9 @@ button {
 @media (max-width: 860px) {
   .nl img {
     height: 42px;
+  }
+  .nl__word {
+    font-size: 27px;
   }
   .nb__in {
     grid-template-columns: 1fr auto;

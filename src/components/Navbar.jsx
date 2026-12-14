@@ -66,7 +66,9 @@ function useActiveSection() {
 
 const LogoLink = ({ className = '' }) => (
   <a className={`nl ${className}`} href="#top" aria-label="الكابتن عزوز، الرئيسية">
-    <img src="/img/logo.svg" alt="" width="270" height="216" />
+    <span className="nl__word serif" aria-hidden="true">
+      عزوز
+    </span>
   </a>
 );
 
