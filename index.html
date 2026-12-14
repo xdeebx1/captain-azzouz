@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#2b6c88" />
+    <title>الكابتن عزوز</title>
+    <meta
+      name="description"
+      content="موقع تحية لمسلسل الكرتون الكابتن عزوز. مش موقع رسمي."
+    />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link
+      rel="preload"
+      href="/fonts/thmanyah-SerifBlack.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      as="image"
+      imagesrcset="/img/hero/sky-s.webp 1200w, /img/hero/sky.webp 2400w"
+      imagesizes="100vw"
+    />
+    <link
+      rel="preload"
+      as="image"
+      imagesrcset="/img/hero/azzouz-s.webp 1200w, /img/hero/azzouz-m.webp 1800w, /img/hero/azzouz.webp 2400w"
+      imagesizes="(max-aspect-ratio: 11/10) 230vw, 100vw"
+      fetchpriority="high"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
